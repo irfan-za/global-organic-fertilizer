@@ -10,6 +10,7 @@ import {
   Facebook,
   Youtube,
   Twitter,
+  Linkedin,
 } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
@@ -65,6 +66,12 @@ const FooterSection = () => {
       icon: <Twitter className="w-6 h-6 mr-2" />,
       name: "X",
       href: "https://x.com/globalorga38485",
+      color: "text-blue-700",
+    },
+    {
+      icon: <Linkedin className="w-6 h-6 mr-2" />,
+      name: "X",
+      href: "https://linkedin.com/in/hakim-almadda-zahran-87b602376",
       color: "text-blue-700",
     },
   ];
