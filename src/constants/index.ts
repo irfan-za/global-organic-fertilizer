@@ -12,7 +12,7 @@ export const galleryImages = [
   },
   {
     id: 3,
-    title: "Fermented Goat Manure",
+    title: "Decomposed Goat Manure",
     description:
       "Sustainable livestock waste processing with beneficial microbes",
   },
@@ -80,7 +80,7 @@ export const products = [
     id: 1,
     title: "Vermicompost",
     description:
-      "Our vermicompost is a high-quality organic fertilizer produced from worm castings, where the worms are primarily fed with cow manure and occasionally supplemented with chicken manure to enhance nutrient levels. The composting process occurs naturally through microbial and earthworm activity, resulting in a nutrient-rich, environmentally friendly organic fertilizer. To simply application, the vermicompost is processed into granular, non-clumping, and easy to apply across various types of agricultural land. The product is further enriched with: Dolomite (±20%) – to balance soil pH and provide calcium and magnesium. rice husk charcoal (<10%) – to enhance soil porosity, aeration, and support microbial life. ",
+      "Global Organic Fertilizer is a trusted Exporter of Vermicompost from Indonesia, providing high-quality organic fertilizers that promote sustainable and environmentally friendly agriculture. Our Vermicompost is produced from nutrient-rich worm castings, where the worms are primarily fed with cow manure and occasionally supplemented with chicken manure to enhance nutrient levels. Through natural microbial and earthworm activity, the material transforms into a superior organic fertilizer processed into granular, non-clumping form, making it easy to apply across various types of agricultural land. The formulation is further enriched with Dolomite (±20%) to help balance soil pH while supplying essential calcium and magnesium, and Rice Husk Charcoal (<10%) to improve soil porosity, aeration, and support beneficial microbial life.",
     category: "Compost",
     features: [
       "Earthworm Processed",
@@ -109,9 +109,9 @@ export const products = [
   },
   {
     id: 2,
-    title: "Fermented Goat Manure",
+    title: "Decomposed Goat Manure",
     description:
-      "Our product is organic fertilizer made from goat manure, sourced from local farms and processed through a natural fermentation method. The raw material is piled and fermented for one month, then ground and fermented again for one week with the addition of Nitrobacter to ensure full nutrient release and maturity.",
+      "Global Organic Fertilizer is a trusted Exporter of Decomposed and Fermented Goat Manure from Indonesia, providing high-quality organic fertilizer produced through a natural two-phase biological process. The goat manure first undergoes a one-month decomposition process using Nitrobacter to ensure optimal nutrient breakdown and material stabilization. The material is then fermented for one week before packaging, resulting in a mature, stable, and nutrient-rich organic fertilizer. This product is ideal for improving soil fertility and supporting sustainable agricultural practices.",
     category: "Manure",
     features: [
       "Locally Sourced",
@@ -139,7 +139,7 @@ export const products = [
     id: 3,
     title: "Rice Husk Charcoal",
     description:
-      "Rice Husk Charcoal is a high-quality organic material made from rice agricultural waste through controlled incomplete combustion.",
+      "Global Organic Fertilizer is a trusted Exporter of Rice Husk Charcoal from Indonesia, providing high-quality organic materials for sustainable and environmentally responsible agriculture. Our Rice Husk Charcoal is made from rice husks, an agricultural byproduct, through a process of controlled incomplete combustion that produces a clean, stable, and porous carbon material. This high-quality organic product helps improve soil structure and supports eco-friendly agricultural practices, while maintaining balanced properties ideal for organic farming applications.",
     category: "Charcoal",
     features: [
       "Rich in Stable Carbon",
@@ -156,7 +156,7 @@ export const products = [
       "Magnesium (MgO)": "0.2–0.5%",
       "pH Level": "6.7-8.0",
       Porosity: "High",
-      "Moisture Content": "10-20%"
+      "Moisture Content": "10-20%",
     },
     benefits: [
       "Improves soil drainage",
